@@ -32,7 +32,7 @@ mvn clean package
 before submitting the topology using the storm command:
 
 ```bash
-storm jar path/to/allmycode.jar org.me.MyCrawlTopology -conf my-crawler-conf.yaml -local"
+storm jar path/to/allmycode.jar org.me.MyCrawlTopology -conf my-crawler-conf.yaml -local
 ```
 While deploying on a production Storm cluster, simply remove the `local` parameter.
 
