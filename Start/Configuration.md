@@ -119,7 +119,7 @@ and also found in [Fetching and partitioning](#fetching-and-partitioning)
 | selenium.delegated.protocol | -           | A string pointing to an implementation of a class which implements `com.digitalpebble.stormcrawler.protocol`. This is called by `DelegatorRemoteDriverProtocol` if the incoming URL does not have `protocol.use.selenium` in its metadata. This allows using Selenium for a subset of the crawl. |
 | selenium.implicitlyWait   | `0`           | The [WebDriver timeout](https://w3c.github.io/webdriver/#timeouts) for the element location strategy to attempt to find elements. |
 | selenium.instances.num    | `1`           | The number of instances to create per WebDriver connection (each item in `selenium.addresses`). |
-| selenium.pageLoadTimeout  | `-1`          | The [WebDriver timeout](https://w3c.github.io/webdriver/#timeouts) for attempting a page navigation load. |
+| selenium.pageLoadTimeout  | `0`          | The [WebDriver timeout](https://w3c.github.io/webdriver/#timeouts) for attempting a page navigation load. |
 | selenium.setScriptTimeout | `0`           | The [WebDriver timeout](https://w3c.github.io/webdriver/#timeouts) for executing a [WebDriver script](https://w3c.github.io/webdriver/#executing-script). If NULL, there is no limit. |
 | topology.message.timeout.secs | `-1`      | Seconds [OKHTTP](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/protocol/okhttp/HttpProtocol.java) will wait for a page to be fetched |
 
