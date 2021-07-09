@@ -4,8 +4,11 @@ interface. Every proxy used in the system is formatted as a **SCProxy**. The **P
 [HTTPProtocol.getProtocolOutput()](https://stormcrawler.net/docs/api/com/digitalpebble/stormcrawler/protocol/Protocol.html#getProtocolOutput-java.lang.String-com.digitalpebble.stormcrawler.Metadata-) 
 the 
 [ProxyManager.getProxy()](https://stormcrawler.net/docs/api/com/digitalpebble/stormcrawler/proxy/ProxyManager.html#getProxy) 
-is called to retrieve a proxy for the individual request. The **ProxyManager** interface can be implemented in a custom class to create custom logic for proxy management and load balancing. Custom implementations can be passed via the config parameter `http.proxy.manager`
-\
+is called to retrieve a proxy for the individual request. The **ProxyManager** interface can be implemented in a custom class to create custom logic for proxy management and load balancing. \
+The default **ProxyManager** implementation is **SingleProxyManager**. This ensures backwards compatibility for prior StormCrawler releases. To use **MultiProxyManager** or custom implementations pass the class path and name via the config parameter `http.proxy.manager`
+```
+http.proxy.manager: "com.digitalpebble.stormcrawler.proxy.MultiProxyManager"
+```
 \
 StormCrawler implements two **ProxyManager** classes by default:
 * [SingleProxyManager](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/proxy/SingleProxyManager.java) 
