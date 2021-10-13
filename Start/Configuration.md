@@ -109,6 +109,7 @@ and also found in [Fetching and partitioning](#fetching-and-partitioning)
 | cacheConfigParamName      | `maximumSize=10000,expireAfterWrite=6h` | `CacheBuilder` configuration for the robots cache in `RobotRulesParser` |
 | errorcacheConfigParamName | `maximumSize=10000,expireAfterWrite=1h` | `CacheBuilder` configuration for the error cache in `RobotRulesParser` |
 | file.encoding             | `UTF-8`       | The encoding of files read by `FileProtocol` |
+| http.custom.headers    | -             | Custom HTTP headers |
 | http.accept            | -             | [HTTP Accept](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept) headers to send with connections using `HttpProtocol`. |
 | http.accept.language   | -             | [HTTP Accept-Language](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Language) headers to send with connections using `HttpProtocol`. |
 | http.content.partial.as.trimmed | `false` | If `true`, tells [OKHTTP](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/protocol/okhttp/HttpProtocol.java) to accept partially fetched content and mark it as trimmed content. Sets `TrimmedContentReason` to `DISCONNECT` |
