@@ -29,7 +29,7 @@ To change the implementation, add the following lines to your _crawler-conf.yaml
 | response headers                   |     Y       |   Y     |    N      |
 | trust all certificates                  |     N       |   [Y](https://github.com/DigitalPebble/storm-crawler/issues/615)      |    N      |
 | HEAD method |     [Y](https://github.com/DigitalPebble/storm-crawler/issues/485)       |   [Y](https://github.com/DigitalPebble/storm-crawler/pull/923)     |    N      |
-| POST method [#641](https://github.com/DigitalPebble/storm-crawler/issues/641)|     N       |   Y     |    N      |
+| POST method |     N       |   [Y](https://github.com/DigitalPebble/storm-crawler/issues/641)     |    N      |
 | verbatim response header |  [Y](https://github.com/DigitalPebble/storm-crawler/issues/317)     |   [Y](https://github.com/DigitalPebble/storm-crawler/issues/506)    |    N      |
 | verbatim request header |  [N](https://github.com/DigitalPebble/storm-crawler/issues/317)     |    [Y](https://github.com/DigitalPebble/storm-crawler/issues/506)    |    N      |
 | navigation and javascript | N | N | Y |
