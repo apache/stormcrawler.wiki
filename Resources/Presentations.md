@@ -33,6 +33,8 @@
 
 ## Release overviews
 
+* _**DigitalPebble's Blog : what's new in [Storm-Crawler 2.2](https://digitalpebble.blogspot.com/2022/01/whats-new-in-stormcrawler-22.html)**_
+
 * _**DigitalPebble's Blog : what's new in [Storm-Crawler 1.18](https://digitalpebble.blogspot.com/2021/05/whats-new-in-stormcrawler-118.html)**_
 
 * _**DigitalPebble's Blog : what's new in [Storm-Crawler 1.17](https://digitalpebble.blogspot.com/2020/07/whats-new-in-stormcrawler-117.html)**_
