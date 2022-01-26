@@ -1,10 +1,13 @@
 ## Talks, tutorials and interviews
 
+* **Crawling the German Health Web: Exploratory Study and Graph Analysis**, Zowalla R, Wetter T, Pfeifer D. 
+J Med Internet Res 2020;22(7):e17853 (https://www.jmir.org/2020/7/e17853/)
+
 * **Tutorial: StormCrawler 1.16 + Elasticsearch 7.5.0** (https://youtu.be/8kpJLPdhvLw) 
 
 * **StormCrawler open source web crawler strengthened by Elasticsearch, Kibana**,  (https://www.elastic.co/blog/stormcrawler-open-source-web-crawler-strengthened-by-elasticsearch-kibana)
 
-* **Harvesting Online Health Information**, Richar Zowalla \[[slides](https://www.slideshare.net/secret/v8Y0qFlGBk7IbB)\]
+* **Harvesting Online Health Information**, Richard Zowalla \[[slides](https://www.slideshare.net/secret/v8Y0qFlGBk7IbB)\]
 
 * _**Tutorial: StormCrawler 1.10 + Apache SOLR 4.7.0**_ (https://youtu.be/F8nvGj03XLo)
 
