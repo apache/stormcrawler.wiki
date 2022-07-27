@@ -16,6 +16,13 @@ The `metadata` argument to [HTTPProtocol.getProtocolOutput()](https://stormcrawl
 
 * `http.post.json`: If this key is present in `metadata`, the protocol sends a POST request. (Available in v1.12+ only for okhttp, see [#641](https://github.com/DigitalPebble/storm-crawler/issues/641))
 
+* `protocol.set-headers`: If this key is present in metadata, the protocol add the specified headers to the request. See [#993](https://github.com/DigitalPebble/storm-crawler/pull/993)
+
+`Md example :`
+`"protocol%2Eset-header": [`
+`"header1=value1",`
+`"header2=value2"`
+`]`
 
 Notes:
 - metadata values starting with `protocol.` may start with a different prefix instead, see `protocol.md.prefix` and [#776](https://github.com/DigitalPebble/storm-crawler/issues/776)
