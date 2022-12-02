@@ -32,12 +32,14 @@ To change the implementation, add the following lines to your _crawler-conf.yaml
 | POST method |     N       |   [Y](https://github.com/DigitalPebble/storm-crawler/issues/641)     |    N      |
 | verbatim response header |  [Y](https://github.com/DigitalPebble/storm-crawler/issues/317)     |   [Y](https://github.com/DigitalPebble/storm-crawler/issues/506)    |    N      |
 | verbatim request header |  [N](https://github.com/DigitalPebble/storm-crawler/issues/317)     |    [Y](https://github.com/DigitalPebble/storm-crawler/issues/506)    |    N      |
+| IP address capture   | N | [Y](https://github.com/DigitalPebble/storm-crawler/pull/691) | N |
 | navigation and javascript | N | N | Y |
 | HTTP/2               | N      | Y  |  (Y)  |
+| configurable connection pool | N | [Y](https://github.com/DigitalPebble/storm-crawler/issues/918) | N |
 
 ## HTTP/2
 
-- the [OKHttp](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/protocol/okhttp/HttpProtocol.java) protocol supports [HTTP/2](https://en.wikipedia.org/wiki/HTTP/2) if the JDK includes [ALPN](https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation) (Java 9 and [Java 8 builds starting early/mid 2020](https://mail.openjdk.java.net/pipermail/jdk8u-dev/2020-January/011042.html)).
+- the [OKHttp](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/protocol/okhttp/HttpProtocol.java) protocol supports [HTTP/2](https://en.wikipedia.org/wiki/HTTP/2) if the JDK includes [ALPN](https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation) (Java 9 and upwards or [Java 8 builds starting early/mid 2020](https://mail.openjdk.java.net/pipermail/jdk8u-dev/2020-January/011042.html)).
 - [HttpClient](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/protocol/httpclient/HttpProtocol.java) does not yet support HTTP/2
 - [Selenium](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/protocol/selenium/SeleniumProtocol.java): whether HTTP/2 is used or not depends on the used driver
 
