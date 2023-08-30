@@ -22,5 +22,6 @@
 * [Gage Piracy](https://gagepiracy.com/)
 * [Clarin ERIC](https://www.clarin.eu/)
 * [OpenWebSearch](https://openwebsearch.eu/owler/)
+* [Heilbronn University](https://shc-info.zml.hs-heilbronn.de/)
 
 Drop us a line at stormcrawler@digitalpebble.com if you want to be added to this page.
