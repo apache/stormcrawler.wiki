@@ -1,4 +1,6 @@
-## Talks, tutorials and interviews
+## Talks, tutorials, articles and interviews
+
+* **OWler: preliminary results for building a collaborative open web crawler**, Dinzinger and al. (https://ca-roll.github.io/downloads/owler.pdf)
 
 * **Presentation: StormCrawler and OpenSearch** (Feb 2023) (https://www.youtube.com/watch?v=azHYI9pnjos)
 
