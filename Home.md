@@ -3,6 +3,7 @@
 ## Getting Started
 * [[Introduction]]
 * [[Configuration]]: how to configure the storm-crawler
+* [[User-Agent-Configuration]]: how the user agent works in StormCrawler and how to configure it
 * [[Registering Metadata for Serialization]]: If your topology doesn't extend `ConfigurableTopology`, you will need to manually register storm-crawler's `Metadata` class for serialization in Storm.
 * [Status Streams](StatusStream): Understanding how streams are used in Storm Crawler
 * [[Debug with Eclipse]]
