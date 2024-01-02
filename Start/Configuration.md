@@ -39,6 +39,8 @@ While deploying on a production Storm cluster, simply remove the `local` paramet
 Passing a configuration file is **mandatory**.
 A sample configuration file can be found [here](https://github.com/DigitalPebble/storm-crawler/blob/master/archetype/src/main/resources/archetype-resources/crawler-conf.yaml).
 
+See [here](https://github.com/DigitalPebble/storm-crawler/wiki/User-Agent-Configuration) for a more detailed explanation of the configuration of the user agent.
+
 ## Configuration options
 The following tables describe all available configuration options and their default values.
 If one of the keys is not present in your YAML file, the default value will be taken.
