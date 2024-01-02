@@ -1,6 +1,7 @@
 - Start
   - [Introduction](Introduction)
   - [Configuration](Configuration)
+  - [User-Agent-Configuration](User-Agent-Configuration)
   - [Debugging with Eclipse](Debug-with-Eclipse)
   - [Registering Metadata for Serialization](Registering-Metadata-for-Serialization)
   - [Status Stream](StatusStream)
