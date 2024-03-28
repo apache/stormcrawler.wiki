@@ -23,6 +23,3 @@
 ## Resources
 * [[Presentations]]
 * [[Powered By]]
-
-## Sponsors
-* [[Sponsors]]
