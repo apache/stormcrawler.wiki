@@ -22,4 +22,3 @@
 - Resources
   - [Powered-By](Powered-By)
   - [Presentations](Presentations)
-- [Sponsors](Sponsors)
