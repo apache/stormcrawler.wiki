@@ -1,4 +1,4 @@
-**Storm-crawler** is a SDK for building web crawlers with [Apache Storm](http://storm.apache.org). The project is under Apache license v2 and consists of a collection of reusable resources and components. 
+**StormCrawler** is a SDK for building web crawlers with [Apache Storm](http://storm.apache.org). The project is under Apache license v2 and consists of a collection of reusable resources and components. 
 
 The aims of storm-crawler is to help build web crawlers that are \:
 * scalable
