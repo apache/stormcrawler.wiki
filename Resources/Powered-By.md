@@ -24,4 +24,4 @@
 * [OpenWebSearch](https://openwebsearch.eu/owler/)
 * [Heilbronn University](https://shc-info.zml.hs-heilbronn.de/)
 
-Drop us a line at stormcrawler@digitalpebble.com if you want to be added to this page.
+Drop us a line at dev@stormcrawler.apache.org if you want to be added to this page.
