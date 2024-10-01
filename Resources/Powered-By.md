@@ -23,5 +23,6 @@
 * [Clarin ERIC](https://www.clarin.eu/)
 * [OpenWebSearch](https://openwebsearch.eu/owler/)
 * [Heilbronn University](https://shc-info.zml.hs-heilbronn.de/)
+* [Contexity](https://www.contexity.com)
 
 Drop us a line at dev@stormcrawler.apache.org if you want to be added to this page.
