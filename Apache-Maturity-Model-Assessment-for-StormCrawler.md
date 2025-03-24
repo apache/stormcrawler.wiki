@@ -42,6 +42,12 @@ Mentors and community members are encouraged to contribute to this page and comm
 | CO20 | The community welcomes contributions from anyone who acts in good faith and in a respectful manner and adds value to the project. | YES. It’s part of the contribution guides, and the current committers are keen to welcome contributions. |
 | CO30 | Contributions include not only source code, but also documentation, constructive bug reports, constructive discussions, marketing, and anything that adds value to the project. | YES. The contribution guides refer to non-source code contributions, like documentation. |
 | CO40 | The community is meritocratic and over time aims to give more rights and responsibilities to contributors who add value to the project. | YES. The community has elected one new committer and one PPMC member during incubation. |
+ CO50 | The way in which contributors can be granted more rights such as commit access or decision power is clearly documented and is the same for all contributors. | YES. The PPMC consists of experienced committers and PMC members from other TLPs. The barrier to entry is not documented but well understood. We do not aim to act as gate keepers and are happy for new faces. |
+| CO60 | The community operates based on consensus of its members who have decision power. Dictators, benevolent or not, are not welcome in Apache projects. | YES. The project works to build consensus. |
+| CO70 | The project strives to answer user questions in a timely manner. | YES. We have mailing lists, but most external user interaction seems to happen via GitHub Discussions. |
+| **Consensus Building** | | |
+| CS10 | The project maintains a public list of its contributors who have decision power -- the project's PMC (Project Management Committee) consists of those contributors. | YES. The website includes a link to a list of committers. |
+
 | **Independence** | | |
 | IN10 | The project is independent from any corporate or organizational influence. | YES. The project team gathers people from different companies. |
 | IN20 | Contributors act as themselves as opposed to representatives of a corporation or organization. | YES. The committers and contributors act on their own initiative without representing a corporation or organization. |
