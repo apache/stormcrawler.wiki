@@ -46,8 +46,11 @@ Mentors and community members are encouraged to contribute to this page and comm
 | CO60 | The community operates based on consensus of its members who have decision power. Dictators, benevolent or not, are not welcome in Apache projects. | YES. The project works to build consensus. |
 | CO70 | The project strives to answer user questions in a timely manner. | YES. We have mailing lists, but most external user interaction seems to happen via GitHub Discussions. |
 | **Consensus Building** | | |
-| CS10 | The project maintains a public list of its contributors who have decision power -- the project's PMC (Project Management Committee) consists of those contributors. | YES. The website includes a link to a list of committers. |
-
+| CS10 | The project maintains a public list of its contributors who have decision power -- the project's PMC (Project Management Committee) consists of those contributors. | TBD|
+| CS20 | Decisions are made by consensus among PMC members and are documented on the project's main communications channel. Community opinions are taken into account, but the PMC has the final word if needed. | YES. The project has been making important decisions on the project mailing lists. Vast majority of, if not all, decisions have had a consensus without any PPMC action needed. |
+| CS30 | Documented voting rules are used to build consensus when discussion is not sufficient. | YES. The project uses the standard ASF voting rules. Voting rules are clearly stated before the voting starts for each individual vote. |
+| CS40 | In Apache projects, vetoes are only valid for code commits and are justified by a technical explanation, as per the Apache voting rules defined in CS30. | YES. The project hasn’t used a veto at any point and relies on robust code reviews. |
+| CS50 | All "important" discussions happen asynchronously in written form on the project's main communications channel. Offline, face-to-face, or private discussions that affect the project are also documented on that channel. | YES. The project has been making important decisions on the project mailing lists. Minor decisions may occasionally happen during code reviews, which are also asynchronous and in written form. |
 | **Independence** | | |
 | IN10 | The project is independent from any corporate or organizational influence. | YES. The project team gathers people from different companies. |
 | IN20 | Contributors act as themselves as opposed to representatives of a corporation or organization. | YES. The committers and contributors act on their own initiative without representing a corporation or organization. |
