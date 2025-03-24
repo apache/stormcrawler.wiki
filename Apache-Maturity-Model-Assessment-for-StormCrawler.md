@@ -14,9 +14,9 @@ Mentors and community members are encouraged to contribute to this page and comm
 | ID   | Description | Status |
 |------|------------|--------|
 | **Code** | | |
-| CD10 | The project produces Open Source software, for distribution to the public at no charge. | YES. The project source code is licensed under the Apache License, version 2.0. |
-| CD20 | The project's code is easily discoverable and publicly accessible. | YES. Linked from the website, which has links to our GitHub projects. |
-| CD30 | The code can be built in a reproducible way using widely available standard tools. | YES. We use Apache Maven, the most widely used build tool in the Scala ecosystem. We have documentation in our repos about builds and contributing. |
+| CD10 | The project produces Open Source software, for distribution to the public at no charge. | YES. The project source code is [licensed](https://www.apache.org/licenses/LICENSE-2.0) under the Apache License, version 2.0. |
+| CD20 | The project's code is easily discoverable and publicly accessible. | YES. Linked from the [website](https://stormcrawler.apache.org/), which has links to our GitHub projects. |
+| CD30 | The code can be built in a reproducible way using widely available standard tools. | YES. We use [Apache Maven](https://maven.apache.org/), the most widely used build tool in the Java ecosystem. We have [documentation](https://github.com/apache/incubator-stormcrawler?tab=readme-ov-file#quickstart) in our repos about builds and contributing. |
 | CD40 | The full history of the project's code is available via a source code control system, in a way that allows any released version to be recreated. | YES. Using Git for source code, document, and website. All the repositories are in GitHub, releases are cut from that repository. All releases are tagged. |
 | CD50 | The provenance of each line of code is established via the source code control system, in a reliable way based on strong authentication of the committer. When third-party contributions are committed, commit messages provide reliable information about the code provenance. | YES. The project uses the git repository, managed by Apache Infra, ensuring provenance of each line of code to a committer. Third-party contributions are accepted in accordance with the code submit guide only. |
 | **Licenses and Copyright** | | |
