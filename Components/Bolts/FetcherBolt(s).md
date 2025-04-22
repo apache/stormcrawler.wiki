@@ -8,7 +8,7 @@ Both declare the same output
 ```
    declarer.declare(new Fields("url", "content", "metadata"));
         declarer.declareStream(
-                com.digitalpebble.storm.crawler.Constants.StatusStreamName,
+                org.apache.storm.crawler.Constants.StatusStreamName,
                 new Fields("url", "metadata", "status"));
 ```
 

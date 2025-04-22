@@ -1,7 +1,7 @@
 ###Registering Metadata for Kryo Serialization
-If your Storm-Crawler topology doesn't extend `com.digitalpebble.storm.crawler.ConfigurableTopology`, you will need to manually register Storm-Crawler's `Metadata` class for serialization in Storm. For more information on Kryo serialization in Apache Storm, you can refer to the [documentation](https://storm.apache.org/documentation/Serialization.html).
+If your Storm-Crawler topology doesn't extend `org.apache.storm.crawler.ConfigurableTopology`, you will need to manually register Storm-Crawler's `Metadata` class for serialization in Storm. For more information on Kryo serialization in Apache Storm, you can refer to the [documentation](https://storm.apache.org/documentation/Serialization.html).
 
-To register `Metadata` for serialization, you'll need to import `backtype.storm.Config` and `com.digitalpebble.storm.crawler.Metadata`. Then, in your topology class, you'll register the class with:
+To register `Metadata` for serialization, you'll need to import `backtype.storm.Config` and `org.apache.storm.crawler.Metadata`. Then, in your topology class, you'll register the class with:
 
 ```java
 Config.registerSerialization(conf, Metadata.class);
@@ -12,7 +12,7 @@ Alternatively you can specify
 
 ```yaml
   topology.kryo.register:
-    - com.digitalpebble.storm.crawler.Metadata
+    - org.apache.storm.crawler.Metadata
 ```
 
 in the configuration file.
@@ -36,7 +36,7 @@ import backtype.storm.tuple.Tuple;
 import backtype.storm.tuple.Values;
 import backtype.storm.utils.Utils;
 
-import com.digitalpebble.storm.crawler.Metadata;
+import org.apache.storm.crawler.Metadata;
 
 import java.util.Map;
 

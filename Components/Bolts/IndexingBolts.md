@@ -9,7 +9,7 @@ The indexing is often the penultimate component in a pipeline and takes the outp
 ```
     public void declareOutputFields(OutputFieldsDeclarer declarer) {
         declarer.declareStream(
-                com.digitalpebble.stormcrawler.Constants.StatusStreamName,
+                org.apache.stormcrawler.Constants.StatusStreamName,
                 new Fields("url", "metadata", "status"));
     }
 ```

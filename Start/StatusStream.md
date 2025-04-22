@@ -11,7 +11,7 @@ Tuples are emitted on the _status_ stream by the parsing bolts for handling outl
 A bolt which sends tuples on the _status_ stream declares its output in the following way \:
 ```
   declarer.declareStream(
-                com.digitalpebble.storm.crawler.Constants.StatusStreamName,
+                org.apache.storm.crawler.Constants.StatusStreamName,
                 new Fields("url", "metadata", "status"));
 ```
 

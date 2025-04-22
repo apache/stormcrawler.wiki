@@ -10,8 +10,8 @@ See [[HTTPProtocol]] for the effect of metadata content on protocol behaviour.
 To change the implementation, add the following lines to your _crawler-conf.yaml_
 
 ```
-  http.protocol.implementation: "com.digitalpebble.stormcrawler.protocol.okhttp.HttpProtocol"
-  https.protocol.implementation: "com.digitalpebble.stormcrawler.protocol.okhttp.HttpProtocol"
+  http.protocol.implementation: "org.apache.stormcrawler.protocol.okhttp.HttpProtocol"
+  https.protocol.implementation: "org.apache.stormcrawler.protocol.okhttp.HttpProtocol"
 ```
 
 * [HttpClient](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/protocol/httpclient/HttpProtocol.java)
