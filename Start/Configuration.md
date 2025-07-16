@@ -91,12 +91,12 @@ as well, although most of that configuration can be found in the
 | http.skip.robots       | `false`       | **1.16 and earlier, replaced by http.robots.file.skip** Ignore robots.txt rules (not recommended) |
 | http.store.headers     | `false`       |
 | http.store.responsetime | `true`        | *not yet implemented* - whether or not to store the response time time in the Metadata |
-| http.timeout           | `10000`       | A connection timeout specified in milliseconds. Tuples that run into this timeout will be emitted with the status ERROR in the [StatusStream](https://github.com/apache/stormcrawler/wiki/StatusStream) |
+| http.timeout           | `10000`       | A connection timeout specified in milliseconds. Tuples that run into this timeout will be emitted with the status ERROR in the [[StatusStream]] |
 | http.use.cookies       | `false`       | Use cookies from the response in requests sent to direct child links. |
 | https.protocol.implementation | `org.apache.stormcrawler.protocol.httpclient.HttpProtocol` | The [Protocol](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/protocol/Protocol.java) implementation for HTTP over SSL |
 | partition.url.mode     | `byHost`      | Possible values are: `byHost`, `byDomain`, `byIP`. Defines how URLs are partitioned and by that routed to the FetcherBolt. For example `byIP` would lead to all tuples with a URL that is served by the same IP address to be always (for the lifetime of your topology) fetched by the same Storm task. This partitioning is important because it makes things like e.g. caching a robots.txt file for a specific domain very efficient. The value you specify here is being used to make use of Storms Field Grouping. |
 | protocols              | `http,https`  | The protocols to support. Each of them has a corresponding `<proto>.protocol.implementation` directive. Don't touch this unless you are implementing additional protocols to be supported. |
-| redirections.allowed   | `true`        | If URL redirects are allowed or not. If set to true, the crawler will emit the targeted URL in the [StatusStream](https://github.com/apache/stormcrawler/wiki/StatusStream) with the status DISCOVERED |
+| redirections.allowed   | `true`        | If URL redirects are allowed or not. If set to true, the crawler will emit the targeted URL in the [[StatusStream]] with the status DISCOVERED |
 | sitemap.discovery      | `false`       | Enable automatic discovery of site maps. |
 
 ### Protocol
@@ -159,7 +159,7 @@ Configures parsing of fetched text and the handling of discovered URIs
 | collections.key        | `collections` | Tags will be stored in the metadata with this as the key. If there is not collections key in the JSON configuration, `Collections` filter reads the key from the main configuration. |
 | feed.filter.hours.since.published | -1 | When a link is found by `FeedParserBolt`, discard it if it has a published time older than _value_ hours. |
 | feed.sniffContent      | `false`       | If the metadata doesn't already indicate that the page is a feed, tells `FeedParserBolt` to sniff the content type metadata and the first part of the file to see if it can detect a feed. This will only work if the server returns `rss+xml` or has `<rss ` in the first few bytes of the content. |
-| parsefilters.config.file | -           | Path to a configuration file for `ParseFilters`. The contents of which are described in the [ParseFilters](https://github.com/apache/stormcrawler/wiki/ParseFilters) wiki page. |
+| parsefilters.config.file | -           | Path to a configuration file for `ParseFilters`. The contents of which are described in the [[ParseFilters]] wiki page. |
 | parsefilters.config.file| `parsefilters.json` | The JSON configuration file that defines your ParseFilters. [Here](https://github.com/apache/stormcrawler/blob/main/archetype/src/main/resources/archetype-resources/src/main/resources/parsefilters.json) is the default one. This influences the behavior of JSoupParserBolt and SiteMapParserBolt. **Note:** if you want to specify your own file you should give it a different name than `parsefilters.json`. For more information see [here](https://github.com/apache/stormcrawler/issues/61) |
 | parser.emitOutlinks    | `true`        | Whether or not to emit outgoing links found in the parsed HTML document to the [StatusStrean](https://github.com/apache/stormcrawler/wiki/StatusStream) as `DISCOVERED`. Your [URL Filters](https://github.com/apache/stormcrawler/wiki/URLFilters) are applied to outgoing links before they are emitted. This option being `true` is crucial if you are building a recursive crawler. |
 | parser.emitOutlinks.max.per.page    | -1 | limits the number of links sent from a page |
@@ -167,7 +167,7 @@ Configures parsing of fetched text and the handling of discovered URIs
 | textextractor.include.pattern | ""     | A list of regex patterns for `TextExtractor` to match text against. Only text matching the patterns will be returned. |
 | textextractor.no.text  | `false`       | Enable to stop `TextExtractor` from extracting any text at all. |
 | track.anchors          | `true`        | Whether or not to add the anchor text (can be > 1) of (filtered) outgoing links with the key `anchors` to the Metadata of a tuple. |
-| urlfilters.config.file | `urlfilters.json`| A JSON configuration file that defines URL filtering strategy. [Here is the default implementation](https://github.com/apache/stormcrawler/blob/main/archetype/src/main/resources/archetype-resources/src/main/resources/urlfilters.json). Please also refer to [URLFilters](https://github.com/apache/stormcrawler/wiki/URLFilters). **Note:** if you want to specify your own file you should give it a different name than `urlfilters.json`. For more information see [here](https://github.com/apache/stormcrawler/issues/61) |
+| urlfilters.config.file | `urlfilters.json`| A JSON configuration file that defines URL filtering strategy. [Here is the default implementation](https://github.com/apache/stormcrawler/blob/main/archetype/src/main/resources/archetype-resources/src/main/resources/urlfilters.json). Please also refer to [[URLFilters]]. **Note:** if you want to specify your own file you should give it a different name than `urlfilters.json`. For more information see [here](https://github.com/apache/stormcrawler/issues/61) |
 
 ### Metadata
 

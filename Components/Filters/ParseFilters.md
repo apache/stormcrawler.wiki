@@ -1,4 +1,4 @@
-**ParseFilters** are called from parsing bolts such as  [JSoupParserBolt](https://github.com/apache/stormcrawler/wiki/JSoupParserBolt) and [SiteMapParserBolt](https://github.com/apache/stormcrawler/wiki/SiteMapParserBolt) to extract data from web pages. The data extracted are stored in the Metadata object. ParseFilters can also modify the **Outlinks** and in that sense act as [[URLFilters]].
+**ParseFilters** are called from parsing bolts such as [[JSoupParserBolt]] and [[SiteMapParserBolt]] to extract data from web pages. The data extracted are stored in the Metadata object. ParseFilters can also modify the **Outlinks** and in that sense act as [[URLFilters]].
 
 ParseFilters need to implement the interface [ParseFilter](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/parse/ParseFilter.java) which has three methods :
 
