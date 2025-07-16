@@ -1,4 +1,4 @@
-The class [MetadataTransfer](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/util/MetadataTransfer.java) is  an important part of the framework and is used in key parts of a pipeline.
+The class [MetadataTransfer](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/util/MetadataTransfer.java) is  an important part of the framework and is used in key parts of a pipeline.
 
 * Fetching
 * Parsing
@@ -12,14 +12,14 @@ A **MetadataTransfer** instance has mainly two methods, both returning Metadata 
             Metadata parentMD)`
 *  `filter(Metadata metadata)`  
 
-The former is used when creating [Outlinks](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/parse/Outlink.java) i.e. in the parsing bolts but also for handling redirections in the [[FetcherBolt(s)]].
+The former is used when creating [Outlinks](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/parse/Outlink.java) i.e. in the parsing bolts but also for handling redirections in the [[FetcherBolt(s)]].
 
-The latter is used by extensions of the [AbstractStatusUpdaterBolt](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/persistence/AbstractStatusUpdaterBolt.java) class to determine which **Metadata** should be persisted.
+The latter is used by extensions of the [AbstractStatusUpdaterBolt](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/persistence/AbstractStatusUpdaterBolt.java) class to determine which **Metadata** should be persisted.
 
 The behavior of the default MetadataTransfer class is driven by configuration only. It has the following options. 
 
-* `metadata.transfer` list of metadata key values to filter or transfer to the outlinks. See [crawler-default.yaml](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/resources/crawler-default.yaml#L23)
-* `metadata.persist` list of metadata key values to persist in the status storage. See [crawler-default.yaml](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/resources/crawler-default.yaml#L28)
+* `metadata.transfer` list of metadata key values to filter or transfer to the outlinks. See [crawler-default.yaml](https://github.com/apache/stormcrawler/blob/main/core/src/main/resources/crawler-default.yaml#L23)
+* `metadata.persist` list of metadata key values to persist in the status storage. See [crawler-default.yaml](https://github.com/apache/stormcrawler/blob/main/core/src/main/resources/crawler-default.yaml#L28)
 * `metadata.track.path` whether to track the URL path or not. Boolean value, true by default.
 * `metadata.track.depth` whether to track the depth from seed. Boolean value, true by default.
 

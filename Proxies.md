@@ -1,9 +1,9 @@
 StormCrawler's proxy system is built on top of the 
-[SCProxy](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/proxy/SCProxy.java) class and the [ProxyManager](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/proxy/ProxyManager.java) 
+[SCProxy](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/proxy/SCProxy.java) class and the [ProxyManager](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/proxy/ProxyManager.java) 
 interface. Every proxy used in the system is formatted as a **SCProxy**. The **ProxyManager** implementations handle the management and delegation of their internal proxies. At the call of 
-[HTTPProtocol.getProtocolOutput()](https://stormcrawler.net/docs/api/com/digitalpebble/stormcrawler/protocol/Protocol.html#getProtocolOutput-java.lang.String-org.apache.stormcrawler.Metadata-) 
+[HTTPProtocol.getProtocolOutput()](https://stormcrawler.net/docs/api/org/apache/stormcrawler/protocol/Protocol.html#getProtocolOutput-java.lang.String-org.apache.stormcrawler.Metadata-) 
 the 
-[ProxyManager.getProxy()](https://stormcrawler.net/docs/api/com/digitalpebble/stormcrawler/proxy/ProxyManager.html#getProxy) 
+[ProxyManager.getProxy()](https://stormcrawler.net/docs/api/org/apache/stormcrawler/proxy/ProxyManager.html#getProxy) 
 is called to retrieve a proxy for the individual request. The **ProxyManager** interface can be implemented in a custom class to create custom logic for proxy management and load balancing. \
 The default **ProxyManager** implementation is **SingleProxyManager**. This ensures backwards compatibility for prior StormCrawler releases. To use **MultiProxyManager** or custom implementations pass the class path and name via the config parameter `http.proxy.manager`
 ```
@@ -11,7 +11,7 @@ http.proxy.manager: "org.apache.stormcrawler.proxy.MultiProxyManager"
 ```
 \
 StormCrawler implements two **ProxyManager** classes by default:
-* [SingleProxyManager](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/proxy/SingleProxyManager.java) 
+* [SingleProxyManager](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/proxy/SingleProxyManager.java) 
 > Manages a single proxy passed by the backwards compatible proxy fields in the configuration
 > ```
 > http.proxy.host
@@ -20,7 +20,7 @@ StormCrawler implements two **ProxyManager** classes by default:
 > http.proxy.user (optional)
 > http.proxy.pass (optional)
 > ```
-* [MultiProxyManager](https://github.com/DigitalPebble/storm-crawler/blob/master/core/src/main/java/com/digitalpebble/stormcrawler/proxy/MultiProxyManager.java)
+* [MultiProxyManager](https://github.com/apache/stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/proxy/MultiProxyManager.java)
 > Manages multiple proxies passed through a TXT file. The file should contain connection strings for all proxies including
 the protocol and authentication (if needed). The file support comment lines (`//` or `#`) and empty lines. The file path 
 should be passed via the config at the below field. The TXT file must be available to all nodes participating in the topology.
